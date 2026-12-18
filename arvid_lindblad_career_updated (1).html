@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arvid Lindblad | Career Journey</title>
+<style>
+:root{--bg:#090b10;--panel:#11151d;--panel2:#171d28;--line:#252d3a;--text:#f3f5f8;--muted:#9ba6b5;--red:#e32636;--red2:#ff4b55;--gold:#e7bd65}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#45151c 0,transparent 38%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif}
+header{position:sticky;top:0;z-index:10;background:#090b10eF;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+.nav{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:900;letter-spacing:.08em;font-size:14px}.brand span{color:var(--red2)}
+nav{display:flex;gap:7px;flex-wrap:wrap}nav button,.action{border:1px solid transparent;background:transparent;color:var(--muted);padding:10px 13px;border-radius:8px;cursor:pointer;font-weight:700}nav button:hover,nav button.active{background:#241319;border-color:#59212b;color:white}
+main{max-width:1180px;margin:auto;padding:28px 22px 70px}.hero{min-height:370px;border:1px solid #49212a;border-radius:20px;overflow:hidden;position:relative;background:linear-gradient(100deg,#151820 0%,#1b1117 55%,#3a111b 100%);display:flex;align-items:end;padding:clamp(24px,5vw,54px)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#090b10dd,transparent 85%),repeating-linear-gradient(135deg,transparent 0 34px,#ffffff06 35px 36px);pointer-events:none}
+.hero-content{position:relative;z-index:1;max-width:650px}.eyebrow{color:var(--red2);font-size:12px;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
+h1{font-size:clamp(42px,8vw,82px);line-height:.92;margin:14px 0 16px;letter-spacing:-.055em;text-transform:uppercase}h1 span{color:var(--red2)}.subtitle{color:#c2c8d1;max-width:560px;line-height:1.6;margin:0 0 24px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.primary{background:var(--red);color:white;border:0}.primary:hover{background:var(--red2)}.secondary{border:1px solid #596171;color:white}
+.section{display:block;padding-top:30px;scroll-margin-top:82px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:14px;margin:0 0 18px}.section-head h2{margin:0;font-size:clamp(24px,4vw,34px)}.section-head p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:19px}.stat-label{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:800}.stat-value{font-size:36px;font-weight:900;margin:9px 0 2px}.stat-note{color:var(--muted);font-size:12px}.accent{color:var(--red2)}
+.split{display:grid;grid-template-columns:1.25fr .75fr;gap:14px;margin-top:14px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:21px}.panel h3{margin:0 0 15px;font-size:17px}.team-row{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-top:1px solid var(--line)}.team-name{font-weight:800}.team-tag{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.team-dot{display:inline-block;width:9px;height:9px;border-radius:2px;background:var(--red);margin-right:9px}
+.timeline{border-left:2px solid #54212b;margin-left:7px;padding-left:19px}.timeline-item{position:relative;padding:0 0 20px}.timeline-item:before{content:"";position:absolute;left:-25px;top:4px;width:10px;height:10px;border-radius:50%;background:var(--red2);box-shadow:0 0 0 4px #35151c}.timeline-item strong{display:block}.timeline-item small{color:var(--muted)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.toolbar input,.toolbar select{background:var(--panel);color:white;border:1px solid var(--line);padding:11px 13px;border-radius:9px;min-width:170px}
+.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:13px;background:var(--panel)}table{width:100%;border-collapse:collapse;min-width:620px}th,td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.08em;background:#151a23}tr:last-child td{border-bottom:0}.pos{font-weight:900;color:var(--gold)}.empty{padding:25px;color:var(--muted);text-align:center}
+.notice{border:1px solid #574522;background:#211c12;color:#e8d6a9;padding:13px 15px;border-radius:10px;font-size:13px;line-height:1.5;margin-top:16px}
+.season-card{display:flex;justify-content:space-between;align-items:center;gap:15px}.season-card h3{margin:0 0 5px}.season-card p{margin:0;color:var(--muted);font-size:13px}.pill{font-size:11px;font-weight:900;padding:6px 9px;border-radius:30px;background:#32151b;color:#ff8790;border:1px solid #61232d}
+footer{max-width:1180px;margin:auto;padding:0 22px 30px;color:#697485;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:1050px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.hero{min-height:330px}}
+@media(max-width:480px){main{padding:18px 14px 50px}.grid{grid-template-columns:repeat(2,1fr);gap:8px}.card{padding:14px}.stat-value{font-size:29px}.hero{padding:24px 20px}nav button{padding:8px 10px;font-size:12px}}
+.profile-card{position:relative;overflow:hidden;min-height:270px;background:radial-gradient(circle at 92% 15%,#5b1723 0,transparent 36%),linear-gradient(135deg,#171c28,#11151d 58%,#281018);border-color:#63303a}.profile-top{display:flex;align-items:center;gap:20px;margin-bottom:18px}.profile-avatar{width:100px;height:100px;flex:0 0 100px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(145deg,#e32636,#64101d);font-size:35px;font-weight:1000;letter-spacing:-.08em;box-shadow:0 12px 35px #0008;border:1px solid #ff687455}.profile-name{font-size:clamp(24px,3vw,34px);font-weight:950;letter-spacing:-.04em}.profile-sub{color:#ff8790;font-size:12px;font-weight:900;letter-spacing:.15em;margin-top:5px}.profile-info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}.profile-info .team-row{padding:12px 0}.profile-highlight{display:inline-flex;align-items:center;gap:7px;border:1px solid #745b31;background:#292113;color:#f0d89c;padding:8px 11px;border-radius:9px;font-size:12px;font-weight:850;margin-top:16px}
+.profile-featured{min-height:0;margin:16px 0 14px;padding:clamp(24px,4vw,38px);border:1px solid #8d3442;background:radial-gradient(ellipse at 88% 5%,#8c1d30 0,transparent 34%),radial-gradient(ellipse at 5% 100%,#30223a 0,transparent 40%),linear-gradient(120deg,#171c28 0%,#1b1118 65%,#35101a 100%);box-shadow:0 18px 55px #0006}
+.profile-featured .profile-top{gap:26px;margin-bottom:25px;position:relative}.profile-featured .profile-avatar{width:138px;height:138px;flex-basis:138px;border-radius:27px;font-size:48px}.profile-featured .profile-name{font-size:clamp(36px,5vw,54px);line-height:1.05}.profile-kicker{font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:900;margin-bottom:9px}.profile-featured .profile-sub{font-size:13px}.profile-mark{margin-left:auto;font-size:clamp(52px,8vw,94px);font-weight:1000;font-style:italic;letter-spacing:-.1em;color:#ffffff16;padding-right:12px}.profile-details{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 30px;border-top:1px solid #ffffff20;padding-top:10px}.profile-details .team-row{padding:16px 0}.profile-details .team-tag{font-size:11px}.profile-details .team-name{font-size:15px}.profile-details strong{font-size:21px;color:#ff6671}
+@media(max-width:650px){.profile-featured .profile-top{align-items:flex-start;flex-wrap:wrap}.profile-featured .profile-avatar{width:88px;height:88px;flex-basis:88px;font-size:32px}.profile-mark{position:absolute;right:0;top:0;font-size:45px}.profile-details{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}}.news-feed{display:grid;gap:12px}.news-empty{border:1px dashed var(--line)}.news-card{padding:20px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.news-meta{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}.news-card h3{font-size:clamp(19px,3vw,25px);margin:10px 0}.news-card p{color:var(--muted);line-height:1.6;margin:0}.news-tag{font-size:11px;letter-spacing:.12em;color:var(--gold);font-weight:800}
+
+.live-panel{margin:16px 0 4px;padding:clamp(18px,3vw,26px);border:1px solid #7a2937;background:radial-gradient(ellipse at 95% 0%,#541521 0,transparent 38%),linear-gradient(120deg,#171c25,#11151d 65%,#211017);box-shadow:0 12px 35px #0004}
+.live-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}.live-label{display:flex;align-items:center;gap:9px;color:#ff8790;font-size:11px;font-weight:950;letter-spacing:.18em}.live-dot{width:8px;height:8px;border-radius:50%;background:#ff4352;box-shadow:0 0 0 5px #e3263625}.live-gp{font-size:clamp(21px,3vw,29px);font-weight:950;margin:8px 0 4px}.live-sub{color:var(--muted);font-size:13px}.live-stage{display:flex;gap:7px;flex-wrap:wrap;margin:16px 0 19px}.live-stage span{padding:7px 10px;border:1px solid var(--line);border-radius:7px;color:#8993a1;font-size:11px;font-weight:850}.live-stage .done{color:#c5ccd5;background:#1b222c}.live-stage .now{color:white;background:#7d1c2b;border-color:#c63b4b;box-shadow:0 0 18px #e3263620}.live-content{display:grid;grid-template-columns:1fr 1.2fr;gap:16px}.live-current{padding:17px;border:1px solid #632632;border-radius:12px;background:#0d1118}.live-current .session-name{font-size:clamp(26px,4vw,38px);font-weight:1000;letter-spacing:-.04em;margin:5px 0}.live-current p{color:var(--muted);font-size:13px;line-height:1.5;margin:0}.live-drivers{padding:16px;border:1px solid var(--line);border-radius:12px;background:#0d1118}.live-drivers-title{font-size:12px;color:var(--muted);font-weight:850;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}.driver-chips{display:flex;gap:8px;flex-wrap:wrap}.driver-chip{padding:8px 11px;border-radius:7px;background:#1b222c;border:1px solid #303a49;font-size:12px;font-weight:800}.driver-chip.featured{border-color:#9a3442;color:#ff9aa2;background:#30151d}.live-foot{margin-top:12px;color:#778291;font-size:11px}
+@media(max-width:650px){.live-content{grid-template-columns:1fr}.live-stage{gap:5px}.live-stage span{padding:7px 8px;font-size:10px}}
+
+
+/* Update: Bahrain GP, driver rating, analytics and Red Bull visual */
+.redbull-can{width:54px;height:112px;flex:0 0 54px;position:relative;margin-left:8px;border-radius:13px 13px 10px 10px;background:linear-gradient(90deg,#9b0e1d,#f12635 28%,#c90f24 72%,#740a18);border:2px solid #e7bd65;box-shadow:0 8px 24px #0008,inset 5px 0 8px #ffffff28;transform:rotate(7deg)}
+.redbull-can:before{content:"";position:absolute;top:-6px;left:13px;width:24px;height:7px;border-radius:5px 5px 2px 2px;background:linear-gradient(#ddd,#777);border:1px solid #aaa}
+.redbull-can:after{content:"RED\A BULL";white-space:pre;position:absolute;inset:31px 0 auto;text-align:center;color:#fff;font-weight:1000;font-size:10px;line-height:1.1;text-shadow:0 1px 2px #222;letter-spacing:-.5px}
+.can-sun{position:absolute;width:20px;height:20px;border-radius:50%;background:#f4d34e;left:16px;top:12px;box-shadow:0 0 0 2px #fff8}
+.profile-rating{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;margin-top:22px;padding:20px;border:1px solid #65313a;border-radius:14px;background:linear-gradient(120deg,#171b25,#201219)}
+.ovr{font-size:64px;line-height:1;font-weight:1000;letter-spacing:-.07em;color:#fff}.ovr small{display:block;font-size:11px;letter-spacing:.16em;color:var(--gold);margin-top:7px}
+.rating-list{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.rating-item{padding:12px;background:#0c1017;border:1px solid var(--line);border-radius:10px}.rating-item b{display:block;font-size:25px;margin-top:5px}.rating-item span{font-size:10px;color:var(--muted);letter-spacing:.07em;text-transform:uppercase}
+.achievement{display:flex;align-items:center;gap:12px;margin-top:13px;padding:14px 16px;border:1px solid #7a6335;background:linear-gradient(100deg,#292113,#17151a);border-radius:12px}.achievement .medal{font-size:28px}.achievement strong{display:block}.achievement small{color:var(--muted)}
+.analytics-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.bar-row{display:grid;grid-template-columns:110px 1fr 35px;gap:10px;align-items:center;margin:13px 0;font-size:12px}.bar-track{height:9px;border-radius:20px;background:#252c38;overflow:hidden}.bar-fill{height:100%;border-radius:20px;background:linear-gradient(90deg,#a51c2b,#ff5965)}.analysis-note{color:var(--muted);font-size:12px;line-height:1.5;margin-top:12px}.expert-quote{border-left:3px solid var(--red2);padding:10px 14px;margin:13px 0;background:#ffffff05;color:#dce1e8;line-height:1.55}.podium-strip{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.podium-strip span{padding:8px 11px;border-radius:8px;background:#1c222d;border:1px solid var(--line);font-size:12px}
+.playlist-card{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.playlist-art{width:82px;height:82px;border-radius:12px;background:radial-gradient(circle at 70% 25%,#e32636,#551321 55%,#11151d);display:grid;place-items:center;font-size:28px;font-weight:1000}
+@media(max-width:700px){.profile-rating{grid-template-columns:1fr}.rating-list{grid-template-columns:repeat(2,1fr)}.analytics-grid{grid-template-columns:1fr}.redbull-can{width:42px;height:88px;flex-basis:42px}.redbull-can:after{font-size:8px;top:27px}.can-sun{width:15px;height:15px;left:12px}}
+
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="brand">AL<span>.</span> CAREER JOURNEY</div>
+  <nav aria-label="Основная навигация">
+    <button class="active" data-tab="overview">Обзор</button>
+    <button data-tab="seasons">Сезоны</button>
+    <button data-tab="races">Архив гонок</button>
+    <button data-tab="teams">Команды</button>
+    <button data-tab="analytics">Аналитика</button>
+    <button data-tab="news">Новости</button>
+  </nav>
+</div></header>
+<main>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">The journey of a future champion</div>
+      <h1>Arvid <span>Lindblad</span></h1>
+      <p class="subtitle">История карьеры. Каждая гонка, каждый подиум и каждый поворот на пути к вершине Формулы-1.</p>
+      <div class="hero-actions">
+        <button class="action primary" data-jump="races">Открыть архив гонок ↗</button>
+        <button class="action secondary" data-jump="seasons">История сезонов</button>
+      </div>
+    <div class="redbull-can" aria-label="Декоративная банка Red Bull"><span class="can-sun"></span></div>
+  </section>
+
+  <section class="panel live-panel" aria-label="Текущий этап">
+    <div class="live-head">
+      <div><div class="live-label"><span class="live-dot"></span> РЕЗУЛЬТАТЫ · ЭТАП ЗАВЕРШЁН</div><div class="live-gp">Гран-при Бахрейна · Победа Линдблада</div><div class="live-sub">Сезон 2027 · 4-й этап · Сахир · Финиш</div></div>
+      <span class="pill">ПОБЕДА · GRAND SLAM LEAD</span>
+    </div>
+    <div class="live-stage" aria-label="Этапы гоночного уик-энда">
+      <span class="done">Практика ✓</span><span class="done">Q1 ✓</span><span class="done">Q2 ✓</span><span class="done">Q3 ✓</span><span class="done">Гонка · завершена ✓</span>
+    </div>
+    <div class="live-content">
+      <div class="live-current"><div class="eyebrow">ФИНИШ · ГРАН-ПРИ БАХРЕЙНА</div><div class="session-name">ЛИНБЛАД — P1 🏆</div><p>Арвид Линдблад превратил поул в победу и не уступил лидерство ни на одном круге. Антонелли финишировал вторым, Норрис — третьим. Пиастри сошёл на 17-м круге из-за технической неисправности. Хаджар получил Driver of the Day.</p></div>
+      <div class="live-drivers"><div class="live-drivers-title">Победный подиум · топ-10</div><div class="driver-chips">
+        <span class="driver-chip featured">P1 · Arvid Lindblad</span><span class="driver-chip">P2 · Kimi Antonelli</span><span class="driver-chip">P3 · Lando Norris</span><span class="driver-chip">P4 · Charles Leclerc</span><span class="driver-chip">P5 · Lewis Hamilton</span><span class="driver-chip">P6 · Max Verstappen</span><span class="driver-chip">P7 · George Russell</span><span class="driver-chip">P8 · Pierre Gasly</span><span class="driver-chip">P9 · Isack Hadjar</span><span class="driver-chip">P10 · Alex Albon</span></div><div class="live-foot">Итоговая классификация по предоставленным снимкам игрового экрана.</div></div>
+    </div>
+  </section>
+
+  <section id="overview" class="section active">
+    <div class="section-head"><div><h2>Карьерная статистика</h2><p>Сезон 2026 · 24 этапа · итоговый архив</p></div><span class="pill">CAREER PROFILE</span></div>
+    <div class="panel" style="margin-bottom:14px;border-color:#765b2a;background:linear-gradient(110deg,#211b12,#17151a)">
+      <div class="eyebrow" style="color:var(--gold)">2026 WORLD CHAMPION</div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+        <div><h2 style="font-size:clamp(27px,5vw,42px);margin:9px 0 5px">ARVID LINDBLAD</h2><p style="margin:0;color:#d4c7a8">Чемпион мира 2026 · 547 очков · 17 побед · 17 поулов</p></div>
+        <div style="font-size:52px">🏆</div>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="stat-label">Чемпионские титулы</div><div class="stat-value accent" id="titles">1</div><div class="stat-note">Зафиксировано в архиве</div></div>
+      <div class="card"><div class="stat-label">Победы</div><div class="stat-value" id="wins">21</div><div class="stat-note">17 в 2026 · 4 в 2027</div></div>
+      <div class="card"><div class="stat-label">Поулы</div><div class="stat-value" id="poles">22</div><div class="stat-note">17 в 2026 · 5 в 2027</div></div>
+      <div class="card"><div class="stat-label">Очки · 2026</div><div class="stat-value" id="points2026">547</div><div class="stat-note">Первый сезон · Racing Bulls</div></div>
+      <div class="card"><div class="stat-label">Очки · 2027</div><div class="stat-value" id="points2027">108</div><div class="stat-note">После победы в Бахрейне · Red Bull</div></div>
+    </div>
+    <div class="panel profile-card profile-featured">
+      <div class="profile-top"><div class="profile-avatar">AL</div><div class="profile-heading"><div class="profile-kicker">OFFICIAL CAREER DRIVER PROFILE</div><div class="profile-name">Arvid Lindblad</div><div class="profile-sub">RED BULL RACING · CAR NUMBER  — · F1 26 CAREER</div><div class="profile-highlight">🏆 WORLD CHAMPION 2026 · 1× WORLD TITLE</div></div><div class="profile-mark">RB</div><div class="redbull-can" aria-label="Банка Red Bull"><span class="can-sun"></span></div></div>
+      <div class="profile-info profile-details"><div class="team-row"><div><div class="team-tag">Национальность</div><div class="team-name">🇬🇧 Великобритания</div></div></div><div class="team-row"><div><div class="team-tag">Текущая команда</div><div class="team-name">Red Bull Racing</div></div><strong class="accent">RB</strong></div><div class="team-row"><div><div class="team-tag">Победы за карьеру</div><div class="team-name">21 · 17 в 2026 + 4 в 2027</div></div><strong class="accent">21×</strong></div><div class="team-row"><div><div class="team-tag">Поулы за карьеру</div><div class="team-name">22 · 17 в 2026 + 5 в 2027</div></div><strong class="accent">22×</strong></div><div class="team-row"><div><div class="team-tag">Очки · сезон 2026</div><div class="team-name">Racing Bulls</div></div><strong>547</strong></div><div class="team-row"><div><div class="team-tag">Очки · сезон 2027</div><div class="team-name">Red Bull Racing · после 4 этапов</div></div><strong>108</strong></div></div>
+      <div class="profile-rating"><div class="ovr">92<small>OVERALL RATING</small></div><div class="rating-list"><div class="rating-item"><span>Опыт · EXP</span><b>82</b></div><div class="rating-item"><span>Мастерство · RAC</span><b>86</b></div><div class="rating-item"><span>Осведомлённость · AWA</span><b>89</b></div><div class="rating-item"><span>Скорость · PAC</span><b>96</b></div><div class="rating-item"><span>Концентрация · FOC</span><b>95</b></div></div></div>
+      <div class="achievement"><div class="medal">🏅</div><div><strong>25 PODIUMS · ДОСТИЖЕНИЕ РАЗБЛОКИРОВАНО</strong><small>Карьерная отметка · празднование на подиуме вместе с командой Red Bull Racing</small></div></div>
+    </div>
+    <div class="split">
+      <div class="panel"><h3>Последние карьерные события</h3><div class="timeline">
+        <div class="timeline-item"><strong>Переход в Red Bull</strong><small>Начало второго сезона · 2027</small></div>
+        <div class="timeline-item"><strong>Чемпионский сезон</strong><small>547 очков · 17 побед · 17 поулов · титул чемпиона мира</small></div>
+        <div class="timeline-item"><strong>Старт пути в Racing Bulls</strong><small>Начало сохранённой истории</small></div>
+      </div></div>
+      <div class="panel"><h3>Карьерный итог</h3><div class="team-row"><div><div class="team-tag">Титулы чемпиона мира</div><div class="team-name">2026</div></div><strong class="accent">1</strong></div><div class="team-row"><div><div class="team-tag">Победы · всего</div><div class="team-name">За два сезона</div></div><strong>20</strong></div><div class="team-row"><div><div class="team-tag">Поулы · всего</div><div class="team-name">За два сезона</div></div><strong>20</strong></div><div class="team-row"><div><div class="team-tag">Очки · всего</div><div class="team-name">547 (2026) + 83 (2027)</div></div><strong>630</strong></div></div>
+    </div>
+    <div class="split">
+      <div class="panel"><h3>Итог чемпионата пилотов · 2026</h3>
+        <div class="team-row"><div><div class="team-name"><span class="accent">1.</span> Arvid Lindblad</div><div class="team-tag">Racing Bulls</div></div><strong>547 очков</strong></div>
+        <div class="team-row"><div><div class="team-name">2. Lando Norris</div></div><strong>430 очков</strong></div>
+        <div class="team-row"><div><div class="team-name">3. Kimi Antonelli</div></div><strong>403 очка</strong></div>
+        <div class="team-row"><div><div class="team-name">4. Lewis Hamilton</div></div><strong>257 очков</strong></div>
+        <div class="team-row"><div><div class="team-name">5. Charles Leclerc</div></div><strong>242 очка</strong></div>
+        <div class="team-row"><div><div class="team-name">6. Max Verstappen</div></div><strong>200 очков</strong></div>
+        <div class="stat-note">Итоговые очки первых шести пилотов чемпионата внесены по твоим данным.</div>
+      </div>
+      <div class="panel"><h3>Кубок конструкторов · 2026</h3>
+        <div class="team-row"><div><div class="team-name">2-е место · Racing Bulls</div><div class="team-tag">Arvid Lindblad / Liam Lawson</div></div><strong class="accent">P2</strong></div>
+        <div class="team-row"><div><div class="team-name">Arvid Lindblad</div><div class="team-tag">Личный вклад</div></div><strong>547 очков</strong></div>
+        <div class="team-row"><div><div class="team-name">Liam Lawson</div><div class="team-tag">Напарник</div></div><strong>10 очков</strong></div>
+        <div class="stat-note">Суммарный результат команды: 557 очков.</div>
+      </div>
+    </div>
+    <div class="notice">Результаты всех 24 этапов сезона 2026 добавлены. Стартовые позиции и очки по отдельным гонкам пока не указаны. Очки соперников в личном зачёте не заполнены, чтобы не выдумывать статистику.</div>
+  </section>
+
+  <section id="seasons" class="section">
+    <div class="section-head"><div><h2>Сезоны</h2><p>Каждый год карьеры отдельной главой</p></div></div>
+    <div class="panel season-card">
+      <div><span class="pill">SEASON 01 · WORLD CHAMPION</span><h3 style="margin-top:12px">Сезон 2026 · Racing Bulls</h3><p>547 очков · 17 побед · 17 поулов · 1-е место в личном зачёте · 2-е место в Кубке конструкторов</p><p style="margin-top:7px">Напарник: Liam Lawson · 10 очков</p></div><div class="stat-value accent">P1</div>
+    </div>
+    <div class="panel season-card" style="margin-top:12px">
+      <div><span class="pill">SEASON 02 · IN PROGRESS</span><h3 style="margin-top:12px">Сезон 2027 · Red Bull Racing</h3><p>108 очков · 4 победы · 5 поулов · 1-е место в чемпионате</p><p style="margin-top:7px">Текущая серия: <strong class="accent">4 победы подряд</strong></p></div><div class="stat-value accent">P1</div>
+    </div>
+    <div class="panel" style="margin-top:12px">
+      <div class="section-head" style="margin-bottom:8px"><div><h3>Текущий чемпионат пилотов · сезон 2</h3><p>Промежуточное положение в личном зачёте</p></div><span class="pill">UPDATED STANDINGS</span></div>
+      <div class="team-row"><div><div class="team-name"><span class="accent">1.</span> Arvid Lindblad</div><div class="team-tag">Red Bull Racing · 4 победы подряд</div></div><strong class="accent">108 очков</strong></div>
+      <div class="team-row"><div><div class="team-name">2. Kimi Antonelli</div></div><strong>58 очков</strong></div>
+      <div class="team-row"><div><div class="team-name">3. Lando Norris</div></div><strong>56 очков</strong></div>
+      <div class="team-row"><div><div class="team-name">4. Charles Leclerc</div></div><strong>53 очка</strong></div>
+      <div class="team-row"><div><div class="team-name">5. George Russell</div></div><strong>40 очков</strong></div>
+      <div class="team-row"><div><div class="team-name">6. Lewis Hamilton</div></div><strong>39 очков</strong></div>
+      <div class="team-row"><div><div class="team-name">7. Max Verstappen</div></div><strong>36 очков</strong></div>
+      <div class="team-row"><div><div class="team-name">8. Carlos Sainz</div></div><strong>16 очков</strong></div>
+      <div class="team-row"><div><div class="team-name">9. Oscar Piastri</div></div><strong>12 очков</strong></div>
+      <div class="team-row"><div><div class="team-name">10. Alex Albon</div></div><strong>11 очков</strong></div>
+      <div class="notice" style="margin-top:12px">Личный зачёт пересчитан после четвёртого этапа с учётом всех очков из итогового протокола Бахрейна.</div>
+    </div>
+    <div class="notice">Сезон 2 ещё продолжается. Архив отдельных гонок и результаты напарника добавим по мере того, как ты их сообщишь.</div>
+  </section>
+
+  <section id="races" class="section">
+    <div class="section-head"><div><h2>Архив гонок</h2><p>Результаты всех этапов и набранные очки</p></div></div>
+    <div class="toolbar">
+      <input id="raceSearch" type="search" placeholder="Поиск по Гран-при..." aria-label="Поиск гонки">
+      <select id="seasonFilter" aria-label="Фильтр сезона"><option value="all">Все сезоны</option><option value="1">Сезон 1</option><option value="2">Сезон 2</option></select>
+    </div>
+    <div class="table-wrap"><table><thead><tr><th>Этап</th><th>Гран-при</th><th>Финиш</th><th>Очки</th><th>Команда</th></tr></thead><tbody id="raceRows"></tbody></table><div class="empty" id="emptyState">Гонки не найдены. Измени запрос или фильтр.</div></div>
+    <div class="notice">Никакие результаты не выдумываем: таблица будет заполняться только по твоим данным из игры.</div>
+  </section>
+
+  <section id="teams" class="section">
+    <div class="section-head"><div><h2>Кубок конструкторов</h2><p>Текущий сезон · положение всех 11 команд</p></div><span class="pill">SEASON 02</span></div>
+    <div class="panel">
+      <div class="team-row"><div><div class="team-tag">P1 · Лидер чемпионата</div><div class="team-name"><span class="team-dot"></span>Red Bull Racing</div><div class="team-tag">Arvid Lindblad · Max Verstappen</div></div><strong class="accent">144 очка</strong></div>
+      <div class="team-row"><div><div class="team-tag">P2</div><div class="team-name"><span class="team-dot"></span>Mercedes</div><div class="team-tag">Kimi Antonelli · George Russell</div></div><strong>98 очков</strong></div>
+      <div class="team-row"><div><div class="team-tag">P3</div><div class="team-name"><span class="team-dot"></span>Ferrari</div><div class="team-tag">Lewis Hamilton · Charles Leclerc</div></div><strong>92 очка</strong></div>
+      <div class="team-row"><div><div class="team-tag">P4</div><div class="team-name"><span class="team-dot"></span>McLaren</div><div class="team-tag">Oscar Piastri · Lando Norris</div></div><strong>68 очков</strong></div>
+      <div class="team-row"><div><div class="team-tag">P5</div><div class="team-name"><span class="team-dot"></span>Williams</div><div class="team-tag">Carlos Sainz · Alex Albon</div></div><strong>27 очков</strong></div>
+      <div class="team-row"><div><div class="team-tag">P6</div><div class="team-name"><span class="team-dot"></span>Alpine</div><div class="team-tag">Isack Hadjar · Pierre Gasly</div></div><strong>4 очка</strong></div>
+      <div class="team-row"><div><div class="team-tag">P7</div><div class="team-name"><span class="team-dot"></span>Audi</div><div class="team-tag">Nico Hülkenberg · Gabriel Bortoleto</div></div><strong>1 очко</strong></div>
+      <div class="team-row"><div><div class="team-tag">P8</div><div class="team-name"><span class="team-dot"></span>Haas</div><div class="team-tag">Esteban Ocon · Oliver Bearman</div></div><strong>0 очков</strong></div>
+      <div class="team-row"><div><div class="team-tag">P9</div><div class="team-name"><span class="team-dot"></span>Aston Martin</div><div class="team-tag">Victor Martins · Franco Colapinto</div></div><strong>0 очков</strong></div>
+      <div class="team-row"><div><div class="team-tag">P10</div><div class="team-name"><span class="team-dot"></span>Cadillac</div><div class="team-tag">Sergio Pérez · Valtteri Bottas</div></div><strong>0 очков</strong></div>
+      <div class="team-row"><div><div class="team-tag">P11</div><div class="team-name"><span class="team-dot"></span>Racing Bulls</div><div class="team-tag">Lance Stroll · Liam Lawson</div></div><strong>0 очков</strong></div>
+    </div>
+    <div class="notice">После четырёх этапов Red Bull Racing лидирует в Кубке конструкторов со 144 очками. Суммы пересчитаны с учётом результатов Бахрейна.</div>
+    <div class="section-head" style="margin-top:28px"><div><h2>История команд Арвида</h2><p>Путь от первой команды к Red Bull Racing</p></div></div>
+    <div class="panel">
+      <div class="team-row"><div><div class="team-tag">Первая команда · сезон 1</div><div class="team-name"><span class="team-dot"></span>Racing Bulls</div><div class="team-tag">2-е место в Кубке конструкторов · Liam Lawson: 10 очков</div></div><span class="pill">PAST</span></div>
+      <div class="team-row"><div><div class="team-tag">Сезон 2 · текущая команда</div><div class="team-name"><span class="team-dot"></span>Red Bull Racing</div><div class="team-tag">Arvid Lindblad · Max Verstappen</div></div><span class="pill">CURRENT</span></div>
+    </div>
+  </section>
+
+  <section id="analytics" class="section">
+    <div class="section-head"><div><h2>Аналитика · DATA CENTER</h2><p>Показатели пилота, форма команд и разбор четвёртого этапа</p></div><span class="pill">ROUND 04 · BAHRAIN</span></div>
+    <div class="analytics-grid">
+      <div class="panel"><h3>Профиль скорости Арвида</h3>
+        <div class="bar-row"><span>Скорость</span><div class="bar-track"><div class="bar-fill" style="width:96%"></div></div><b>96</b></div>
+        <div class="bar-row"><span>Концентрация</span><div class="bar-track"><div class="bar-fill" style="width:95%"></div></div><b>95</b></div>
+        <div class="bar-row"><span>Осведомлённость</span><div class="bar-track"><div class="bar-fill" style="width:89%"></div></div><b>89</b></div>
+        <div class="bar-row"><span>Мастерство</span><div class="bar-track"><div class="bar-fill" style="width:86%"></div></div><b>86</b></div>
+        <div class="bar-row"><span>Опыт</span><div class="bar-track"><div class="bar-fill" style="width:82%"></div></div><b>82</b></div>
+        <p class="analysis-note">Игровые характеристики с экрана профиля пилота. Это не телеметрия болида.</p>
+      </div>
+      <div class="panel"><h3>Кубок конструкторов · после Бахрейна</h3>
+        <div class="bar-row"><span>Red Bull</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><b>144</b></div>
+        <div class="bar-row"><span>Mercedes</span><div class="bar-track"><div class="bar-fill" style="width:68%"></div></div><b>98</b></div>
+        <div class="bar-row"><span>Ferrari</span><div class="bar-track"><div class="bar-fill" style="width:64%"></div></div><b>92</b></div>
+        <div class="bar-row"><span>McLaren</span><div class="bar-track"><div class="bar-fill" style="width:47%"></div></div><b>68</b></div>
+        <div class="bar-row"><span>Williams</span><div class="bar-track"><div class="bar-fill" style="width:19%"></div></div><b>27</b></div>
+        <p class="analysis-note">Суммы рассчитаны прибавлением очков Бахрейна к таблице после Японии, которую ты сообщал ранее.</p>
+      </div>
+    </div>
+    <div class="panel" style="margin-top:14px"><h3>Экспертный разбор · Гран-при Бахрейна</h3>
+      <div class="expert-quote"><strong>Главный вывод:</strong> Линдблад провёл гонку лидера чемпионата: старт с поула, контроль позиции на всей дистанции и победа с отрывом 79,009 секунды. По протоколу это был не просто выигрыш, а полностью контролируемый уик-энд.</div>
+      <div class="expert-quote"><strong>Red Bull Racing:</strong> дубль очков на верхних позициях: победа Линдблада и шестое место Ферстаппена после старта десятым. Команда укрепляет лидерство в Кубке конструкторов.</div>
+      <div class="expert-quote"><strong>Mercedes:</strong> Антонелли взял второе место, Расселл — седьмое. Команда набрала 24 очка за этап и остаётся ближайшим преследователем Red Bull по сумме этого уик-энда.</div>
+      <div class="expert-quote"><strong>McLaren:</strong> Норрис спас подиум, но сход Пиастри из-за технической неисправности на 17-м круге лишил команду второго результата.</div>
+      <div class="expert-quote"><strong>Williams:</strong> контрастный этап: Албон зацепил одно очко, а Сайнс опустился с седьмой стартовой позиции на 17-е место.</div>
+      <div class="expert-quote"><strong>Alpine:</strong> Хаджар поднялся с P15 на P9 и получил Driver of the Day. Это один из заметных индивидуальных прорывов гонки.</div>
+      <p class="analysis-note">Это редакционный разбор по предоставленному протоколу и таблице очков. Комментарии не являются реальными цитатами конкретных телекомментаторов или экспертов.</p>
+    </div>
+    <div class="split">
+      <div class="panel"><h3>Результат гонки · топ-10</h3><div class="team-row"><div class="team-name">1 · Arvid Lindblad</div><strong>25</strong></div><div class="team-row"><div class="team-name">2 · Kimi Antonelli</div><strong>18</strong></div><div class="team-row"><div class="team-name">3 · Lando Norris</div><strong>15</strong></div><div class="team-row"><div class="team-name">4 · Charles Leclerc</div><strong>12</strong></div><div class="team-row"><div class="team-name">5 · Lewis Hamilton</div><strong>10</strong></div><div class="team-row"><div class="team-name">6 · Max Verstappen</div><strong>8</strong></div><div class="team-row"><div class="team-name">7 · George Russell</div><strong>6</strong></div><div class="team-row"><div class="team-name">8 · Pierre Gasly</div><strong>4</strong></div><div class="team-row"><div class="team-name">9 · Isack Hadjar</div><strong>2 · DOTD</strong></div><div class="team-row"><div class="team-name">10 · Alex Albon</div><strong>1</strong></div></div>
+      <div class="panel"><h3>Driver performance · Bahrain</h3><div class="stat-value accent">+79.009s</div><div class="stat-note">Отрыв Линдблада от Антонелли на финише</div><div class="podium-strip"><span>🏆 Pole → Win</span><span>2 пит-стопа</span><span>1:34.557 · лучший круг</span><span>25 очков</span></div><div class="notice">Линдблад не отдавал лидерство ни разу. Точный номер кругов лидерства отдельно не выводим, так как длина дистанции на снимке не указана.</div></div>
+    </div>
+    <div class="panel playlist-card" style="margin-top:14px"><div class="playlist-art">♪</div><div style="flex:1;min-width:190px"><div class="eyebrow">DRIVER'S PLAYLIST</div><h3 style="margin:6px 0">Плейлист Арвида</h3><p style="color:var(--muted);margin:0;font-size:13px">Музыка из личной подборки · открыть полный список треков в Яндекс Музыке.</p></div><a class="action primary" style="text-decoration:none;display:inline-block" href="https://music.yandex.ru/playlists/5cb24eda-873f-ed49-af5c-dab6ab906239?utm_source=desktop&amp;utm_medium=copy_link" target="_blank" rel="noopener">Открыть плейлист ↗</a></div>
+  </section>
+
+  <section id="news" class="section">
+    <div class="section-head"><div><h2>Новости</h2><p>Лента событий карьеры Arvid Lindblad · F1 26</p></div><span class="pill">CAREER NEWS</span></div>
+    <div class="panel" style="margin-bottom:14px">
+      <div class="eyebrow">NEWSROOM</div>
+      <h3 style="margin:8px 0">История пишется на трассе</h3>
+      <p>Здесь будут появляться новости о поулах, победах, подиумах, переходах между командами и важных событиях сезона. Самые свежие публикации будут находиться сверху.</p>
+    </div>
+    <div id="newsFeed" class="news-feed">
+      <article class="news-card"><div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">ГРАН-ПРИ БАХРЕЙНА · ФИНИШ</span></div><h3>Линдблад превращает поул в победу: ни одной уступленной позиции за всю гонку</h3><p>Арвид Линдблад выиграл Гран-при Бахрейна, стартовав с поула и сохранив первое место от старта до финиша. Пилот Red Bull Racing показал лучший круг гонки — 1:34.557 — и пересёк линию на 79,009 секунды раньше Кими Антонелли. Ландо Норрис завершил гонку третьим.</p><p>Шарль Леклер поднялся с пятого места на четвёртое, Льюис Хэмилтон — с шестого на пятое. Макс Ферстаппен отыграл четыре позиции и финишировал шестым. Отдельная история гонки — Исак Хаджар: старт с P15, финиш на P9 и награда Driver of the Day.</p><p>Оскар Пиастри завершил гонку досрочно: техническая неисправность вынудила McLaren остановить борьбу на 17-м круге. Карлос Сайнс, напротив, потерял десять позиций и финишировал 17-м.</p><blockquote class="news-quote"><strong>Редакционный разбор:</strong> Линдблад провёл практически безошибочную гонку, а Red Bull получила крупный результат для Кубка конструкторов. Для McLaren главным разочарованием стал сход Пиастри.</blockquote><p class="news-note" style="color:var(--muted);font-size:12px">Редакционный материал составлен по итоговому протоколу игры. Аналитический комментарий является авторским, не реальной цитатой эксперта.</p></article>
+      <article class="news-card"><div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">DRIVER OF THE DAY</span></div><h3>Хаджар получает Driver of the Day после прорыва на семь позиций</h3><p>Пилот Alpine Исак Хаджар стартовал 15-м и завершил Гран-при Бахрейна на девятой позиции. Семь отыгранных мест и попадание в очковую десятку принесли ему награду Driver of the Day.</p></article>
+
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">ГРАН-ПРИ БАХРЕЙНА · СТАРТ ГОНКИ</span></div>
+        <h3>Гонка в Бахрейне началась: Линблад возглавляет стартовую решётку</h3>
+        <p>Четвёртый этап сезона 2027 года официально стартовал в Сахире. Арвид Линблад отправился в гонку с поул-позиции после победы в квалификации. Рядом с пилотом Red Bull Racing стартовал Кими Антонелли, третьим на решётке расположился Ландо Норрис.</p>
+        <p>В центре внимания также Williams: Карлос Сайнс начинает гонку с седьмого места, Алекс Албон — с девятого. Макс Ферстаппен стартует десятым и постарается отыграться по ходу дистанции. Первые фактические позиции и события гонки будут добавлены после новых сообщений.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">ГРАН-ПРИ БАХРЕЙНА · ИТОГИ Q3</span></div>
+        <h3>Линблад завоёвывает поул в Бахрейне! Антонелли и Норрис — в топ-3</h3>
+        <p>Арвид Линблад завершил квалификацию Гран-при Бахрейна на первой позиции и обеспечил себе старт с поул-позиции. Кими Антонелли стал вторым, а Ландо Норрис — третьим. Четвёртое место занял Оскар Пиастри, пятое — Шарль Леклер, шестое — Льюис Хэмилтон. Карлос Сайнс квалифицировался седьмым, Джордж Рассел — восьмым, Алекс Албон — девятым. Макс Ферстаппен завершил Q3 на десятой позиции. Теперь внимание переключается на гонку в Сахире.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">ГРАН-ПРИ БАХРЕЙНА · ПОСЛЕ КВАЛИФИКАЦИИ</span></div>
+        <h3>Линблад доволен поулом, Williams празднует двойной выход в Q3, а Ферстаппену предстоит отыгрываться</h3>
+        <p>После квалификации внимание привлекли сразу несколько историй. Арвид Линблад завоевал поул, подтвердив скорость Red Bull после устранения технической проблемы. Отдельных похвал заслуживает Williams: Карлос Сайнс и Алекс Албон оба пробились в Q3 и заняли седьмое и девятое места. Для команды это сильный результат и отличная возможность заработать очки в гонке.</p>
+        <p>Макс Ферстаппен, напротив, завершил решающий сегмент лишь десятым. Теперь четырёхкратному чемпиону предстоит стартовать с конца первой десятки и искать возможности отыграть позиции. На фоне поула Линблада результат напарника станет одной из интриг воскресной гонки.</p>
+        <blockquote class="news-quote"><strong>Арвид Линблад:</strong> «После проблем с тормозной системой особенно приятно завершить квалификацию на первом месте. Команда отлично сработала, а теперь нужно превратить поул в хороший результат в гонке».</blockquote>
+        <p class="news-note" style="color:var(--muted);font-size:12px">Короткий художественный комментарий для архива карьеры; не является дословной реальной цитатой.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">ГРАН-ПРИ БАХРЕЙНА · Q3</span></div>
+        <h3>Линблад задаёт темп в Q3 и выходит на промежуточное первое место</h3>
+        <p>Во время решающего сегмента квалификации Арвид Линблад показал временно лучший круг и обозначил серьёзную заявку на поул-позицию. Позже пилот Red Bull Racing подтвердил этот темп и завершил сессию на первом месте.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">ГРАН-ПРИ БАХРЕЙНА · ТЕХНИЧЕСКИЕ НОВОСТИ</span></div>
+        <h3>Проблема решена: Линдблад готов продолжить квалификацию</h3>
+        <p>Red Bull Racing устранила неисправность тормозной системы, из-за которой ранее возникла тревога на стороне Арвида Линдблада. После проверки болида команда подтвердила, что машина готова к работе. Линдблад сможет продолжить борьбу в Q3 за поул-позицию Гран-при Бахрейна.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">ГРАН-ПРИ БАХРЕЙНА · Q2</span></div>
+        <h3>Q2 начинается: борьба за выход в решающий сегмент квалификации продолжается</h3>
+        <p>Вторая часть квалификации Гран-при Бахрейна стартует на трассе Сахир. После вылета шести пилотов в Q1 оставшиеся гонщики продолжат борьбу за место в топ-10 и путёвку в финальный сегмент. Арвид Линдблад начинает Q2 после лучшего времени в первой части квалификации.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">ГРАН-ПРИ БАХРЕЙНА · ПОСЛЕ Q1</span></div>
+        <h3>Вылетевшие пилоты подвели итоги неудачного Q1</h3>
+        <p>После завершения первой части квалификации шесть пилотов поделились впечатлениями. Эти короткие комментарии — художественная реконструкция для архива карьеры, а не реальные заявления гонщиков.</p>
+        <blockquote class="news-quote"><strong>Лиам Лоусон:</strong> «Нам не хватало стабильности задней части машины. На выходе из нескольких поворотов я терял время, и отыграть его на прямых уже не получалось».</blockquote>
+        <blockquote class="news-quote"><strong>Нико Хюлькенберг:</strong> «Я не смог добиться нужного сцепления от шин на быстром круге. Первый сектор получился неплохим, но дальше круг развалился».</blockquote>
+        <blockquote class="news-quote"><strong>Франко Колапинто:</strong> «В трафике было сложно подготовить чистый круг. Я допустил небольшую ошибку в последнем секторе, а здесь даже мелочи стоят очень дорого».</blockquote>
+        <blockquote class="news-quote"><strong>Валттери Боттас:</strong> «Мы немного промахнулись с настройками. Машина неплохо вела себя на прямых, но в медленных поворотах ей не хватало поворачиваемости».</blockquote>
+        <blockquote class="news-quote"><strong>Лэнс Стролл:</strong> «Баланс болида сегодня постоянно менялся. Я пытался атаковать сильнее, но так и не нашёл уверенности в быстрых поворотах».</blockquote>
+        <blockquote class="news-quote"><strong>Оливер Бермэн:</strong> «На решающей попытке я ошибся в одном из поворотов и потерял драгоценное время. Обидно вылетать, когда разница настолько небольшая».</blockquote>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">ГРАН-ПРИ БАХРЕЙНА · Q1</span></div>
+        <h3>Линдблад возглавил протокол Q1 — шесть пилотов выбывают из борьбы</h3>
+        <p>Первая часть квалификации в Бахрейне завершена. Арвид Линдблад показал лучшее время и стал быстрейшим в Q1. Дальше пройти не удалось Лиаму Лоусону, Нико Хюлькенбергу, Франко Колапинто, Валттери Боттасу, Лэнсу Строллу и Оливеру Бермэну. Линдблад уверенно выходит во второй сегмент квалификации.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">СЕЗОН 2 · ЭТАП 4</span><span class="news-tag">ГРАН-ПРИ БАХРЕЙНА · КВАЛИФИКАЦИЯ</span></div>
+        <h3>Квалификация Гран-при Бахрейна начинается</h3>
+        <p>Гоночный уик-энд на трассе Сахир выходит на решающую стадию. Арвид Линдблад и Макс Ферстаппен готовятся к квалификации, где Red Bull Racing постарается подтвердить высокий темп, показанный на свободных заездах. Впереди борьба за стартовые позиции на воскресную гонку.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">SEASON 2 · ROUND 4</span><span class="news-tag">BAHRAIN GP · PRACTICE PACE</span></div>
+        <h3>Red Bull демонстрирует лучший темп на тренировках в Бахрейне</h3>
+        <p>Red Bull Racing уверенно проводит свободные заезды на трассе Сахир. Болид команды показывает высокий темп, а Арвид Линдблад и Макс Ферстаппен выглядят конкурентоспособно перед продолжением гоночного уик-энда. Теперь команде предстоит перенести скорость тренировок в квалификацию.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">SEASON 2 · ROUND 4</span><span class="news-tag">DRIVER INTERVIEW · BAHRAIN GP</span></div>
+        <h3>Линдблад: «Эта трасса отлично подходит нашей нынешней машине»</h3>
+        <p>После первой тренировочной сессии Арвид Линдблад отметил, что трасса в Бахрейне отлично подходит нынешней конфигурации болида Red Bull. Пилот также признался, что ему очень нравится эта трасса, и он с удовольствием проведёт здесь оставшуюся часть гоночного уик-энда.</p>
+        <blockquote class="news-quote">«Эта трасса действительно отлично подходит нынешней конфигурации нашей машины. Мне очень нравится здесь гонять, поэтому я рад снова оказаться в Бахрейне. Мы продолжим работать с настройками и постараемся сохранить это ощущение до конца уик-энда».</blockquote>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">SEASON 2 · ROUND 4</span><span class="news-tag">BAHRAIN GP · PRACTICE</span></div>
+        <h3>Свободные заезды в Бахрейне завершены</h3>
+        <p>Первая тренировочная сессия Гран-при Бахрейна завершена. Арвид Линдблад и Red Bull Racing закончили работу на трассе. Теперь команда изучит собранные данные и подготовится к следующей сессии.</p>
+      </article>
+      <article class="news-card">
+        <div class="news-meta"><span class="pill">SEASON 2 · ROUND 4</span><span class="news-tag">BAHRAIN GP · 2027</span></div>
+        <h3>Гоночный уик-энд в Бахрейне начинается</h3>
+        <p>Чемпионат 2027 года прибывает в Бахрейн на четвёртый этап сезона. Арвид Линдблад и Макс Ферстаппен готовы представить Red Bull Racing в продолжающейся борьбе за титул.</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+<footer><span>ARVID LINDBLAD · CAREER JOURNEY</span><span>Fan-made career archive · F1 game career</span></footer>
+<script>
+const tabs=[...document.querySelectorAll('nav button')];
+function showTab(id){
+  const target=id==='overview'?document.querySelector('.hero'):document.getElementById(id);
+  if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+  tabs.forEach(b=>b.classList.toggle('active',b.dataset.tab===id));
+}
+tabs.forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.tab)));
+document.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',()=>showTab(b.dataset.jump)));
+const sectionObserver=new IntersectionObserver(entries=>{
+  const visible=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+  if(visible){const id=visible.target.id;tabs.forEach(b=>b.classList.toggle('active',b.dataset.tab===id));}
+},{rootMargin:'-18% 0px -62% 0px',threshold:[0,.15,.3,.5]});
+document.querySelectorAll('main > .section').forEach(section=>sectionObserver.observe(section));
+const races=[
+  {season:1,round:1,gp:"Australia",finish:"P7",points:"6",team:"Racing Bulls"},
+  {season:1,round:2,gp:"China",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:3,gp:"Japan",finish:"P4",points:"12",team:"Racing Bulls"},
+  {season:1,round:4,gp:"Bahrain",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:5,gp:"Saudi Arabia",finish:"P5",points:"10",team:"Racing Bulls"},
+  {season:1,round:6,gp:"Miami",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:7,gp:"Canada",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:8,gp:"Monaco",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:9,gp:"Spain",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:10,gp:"Austria",finish:"P2",points:"18",team:"Racing Bulls"},
+  {season:1,round:11,gp:"Great Britain",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:12,gp:"Belgium",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:13,gp:"Hungary",finish:"P2",points:"18",team:"Racing Bulls"},
+  {season:1,round:14,gp:"Dutch GP",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:15,gp:"Monza",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:16,gp:"Madring",finish:"P18",points:"0",team:"Racing Bulls"},
+  {season:1,round:17,gp:"Azerbaijan",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:18,gp:"Singapore",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:19,gp:"Austin",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:20,gp:"Mexico",finish:"P3",points:"15",team:"Racing Bulls"},
+  {season:1,round:21,gp:"Brazil",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:22,gp:"Las Vegas",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:23,gp:"Qatar",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:1,round:24,gp:"UAE",finish:"P1",points:"25",team:"Racing Bulls"},
+  {season:2,round:1,gp:"Australia",finish:"P1",points:"25",team:"Red Bull Racing"},
+  {season:2,round:2,gp:"China",finish:"P1",points:"25",team:"Red Bull Racing"},
+  {season:2,round:3,gp:"Japan",finish:"P1",points:"25",team:"Red Bull Racing"},
+  {season:2,round:4,gp:"Bahrain",finish:"P1",points:"25",team:"Red Bull Racing"}
+]; // Сезон 2026: 24 этапа; сезон 2027: первые три победы
+const rows=document.getElementById('raceRows'),empty=document.getElementById('emptyState');
+function renderRaces(){
+ const q=document.getElementById('raceSearch').value.toLowerCase();
+ const season=document.getElementById('seasonFilter').value;
+ const filtered=races.filter(r=>(season==='all'||String(r.season)===season)&&r.gp.toLowerCase().includes(q));
+ rows.innerHTML=filtered.map(r=>`<tr><td>${r.round}</td><td>${r.gp}</td><td class="pos">${r.finish}</td><td>${r.points}</td><td>${r.team}</td></tr>`).join('');
+ empty.style.display=filtered.length?'none':'block';
+}
+document.getElementById('raceSearch').addEventListener('input',renderRaces);
+document.getElementById('seasonFilter').addEventListener('change',renderRaces);
+renderRaces();
+</script>
+</body>
+</html>
